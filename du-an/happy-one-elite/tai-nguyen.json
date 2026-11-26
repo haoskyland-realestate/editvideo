@@ -1,6 +1,12 @@
 {
  "slug": "happy-one-elite",
- "cap_nhat": "2026-11-25",
+ "cap_nhat": "2026-11-26",
+ "kho_drive": {
+  "duong_dan": "KHO-EDIT/20_DU-AN/happy-one-elite",
+  "thu_muc_id": "1cqnAkCKxo0aeFDWqS3a4yozuR1OiZ1G5",
+  "muc_luc": "HPOE_MUC-LUC (00_HO-SO-DU-AN), id 1ft4uxv6pO8x1fV0qg96__NjhCh3qyHJv18RUgetttOg – tab TAI-LIEU, DU-KIEN, CANH-QUAY, TU-KHOA",
+  "ghi_chu": "Bản sao tài liệu CĐT và ảnh tách từ slide nằm trong Drive riêng của Hào (không chia sẻ công khai). Khi edit, tra CANH-QUAY để lấy ảnh theo mã HA01–HA21."
+ },
  "quy_uoc_dung_cho_video": {
   "duoc": "đưa lên video được",
   "che-thong-tin": "chỉ chiếu sau khi che thông tin cá nhân",

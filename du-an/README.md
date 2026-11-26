@@ -46,6 +46,10 @@ Giá trị của `dung_cho_video`:
 - `che-thong-tin`: chỉ chiếu sau khi che thông tin cá nhân.
 - `khong`: tài liệu nội bộ hoặc chỉ dùng để lấy số liệu, không chiếu.
 
+## Kho file gốc trên Google Drive
+
+Mỗi dự án có một thư mục trong `KHO-EDIT/20_DU-AN/<slug>` (Drive của Hào), dùng chung bộ thư mục đánh số 00–99 như `hoc-mon`. Mục lục là file `<MÃ>_MUC-LUC` trong `00_HO-SO-DU-AN`, gồm 5 tab: HUONG-DAN, TAI-LIEU (mã TL), DU-KIEN (mã DK), CANH-QUAY (mã HA), TU-KHOA. Số liệu trong `du-an.json` và tab DU-KIEN phải khớp nhau.
+
 ## Tra cứu nhanh
 
 ```bash

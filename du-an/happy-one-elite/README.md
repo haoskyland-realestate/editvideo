@@ -10,6 +10,10 @@ Chung cư cao tầng Vạn Xuân Tam Bình · 218 Tam Bình, P. Tam Bình, TP.HC
 | Điểm nhấn video | Hồ bơi đáy kính trên cao, 39 tiện ích, vườn treo tầng 12A, CĐT đã giao sổ 3 dự án |
 | Xem nhanh | [VR 360](https://360.happyoneelite.vn/overview) · [Google Maps](https://www.google.com/maps/search/?api=1&query=218+Tam+B%C3%ACnh+Th%E1%BB%A7+%C4%90%E1%BB%A9c+TP.HCM) |
 
+## Kho file gốc trên Drive
+
+`KHO-EDIT/20_DU-AN/happy-one-elite` (Drive riêng của Hào, cùng khung với `hoc-mon`): 00_HO-SO-DU-AN, 01_PHAP-LY, 02_GIA-VA-CHINH-SACH, 03_MAT-BANG-SAN-PHAM, 04_VI-TRI-HA-TANG, 05_TIEN-DO-THI-CONG, 06_DAO-TAO-SLIDE, 07_KHACH-HANG-FAQ, 10_VIDEO-THO, 11_ANH-THO, 12_KICH-BAN, 13_DU-AN-DUNG, 14_VIDEO-XUAT, 90_CHO-PHAN-LOAI, 99_LUU-TRU. Mục lục: `00_HO-SO-DU-AN/HPOE_MUC-LUC` (18 tài liệu TL, 27 dữ kiện DK, 21 ảnh HA). Mã Drive ở `tai-nguyen.json` → `kho_drive`.
+
 ## File trong thư mục
 
 - `ho-so.md`: hồ sơ chi tiết (chủ đầu tư, pháp lý, sản phẩm, kỹ thuật, tiện ích, vị trí, giá, chính sách, luận điểm tư vấn).
