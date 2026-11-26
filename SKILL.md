@@ -130,6 +130,9 @@ If the recording is already one good take, don't pick takes by hand:
 `python3 $S/scripts/autocut.py $P/assets/talk.mp4 --noise -30` prints `takes` with the pauses removed.
 
 ### 4. Pick a style, plan beats (`references/styles.md`, `references/reel-json.md`)
+**Reel về dự án bất động sản** (có thư mục `du-an/<slug>/`): đọc `references/du-an.md` trước khi lên beat. Chạy
+`python3 $S/scripts/du_an.py video <slug>`: số liệu trên màn hình phải trùng `du-an.json`; không dùng mục `can_kiem_chung`
+hay câu trong `khong_noi`; B-roll lấy từ `tai-nguyen.json`, chỉ những mục có `dung_cho_video` khác `khong`.
 Seven presets: `clean`, `editorial`, `meme`, `cinematic`, `launch`, `kinetic`, `pop`.
 **Recipes** (custom builds, not reel.json presets; each has its own README, SYSTEM.md and scripts). Follow the README end to end:
 - `recipes/clean-os/`, **Clean OS**: Apple-clean word cards, wide/tight from one 4K camera, literal phone-UI scenes

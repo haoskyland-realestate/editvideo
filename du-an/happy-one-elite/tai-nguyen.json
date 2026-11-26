@@ -1,0 +1,394 @@
+{
+ "slug": "happy-one-elite",
+ "cap_nhat": "2026-11-25",
+ "quy_uoc_dung_cho_video": {
+  "duoc": "đưa lên video được",
+  "che-thong-tin": "chỉ chiếu sau khi che thông tin cá nhân",
+  "khong": "tài liệu nội bộ / nguồn số liệu, không chiếu"
+ },
+ "tai_nguyen": [
+  {
+   "id": "thu-muc-tong",
+   "ten": "Thư mục tổng thông tin dự án (VXS)",
+   "nhom": "00-tong",
+   "loai": "thu-muc",
+   "mo_ta": "Thư mục gốc VXS chia sẻ cho đại lý",
+   "tags": [
+    "tong",
+    "drive"
+   ],
+   "url": "https://drive.google.com/drive/folders/1wgqKCT4D_guAOO6dvwvrMRI7Lty-KM1C",
+   "dung_cho_video": "khong"
+  },
+  {
+   "id": "qd-3079",
+   "ten": "Quyết định chấp thuận chủ trương đầu tư 3079/QĐ-UBND",
+   "nhom": "01-phap-ly",
+   "loai": "pdf",
+   "mo_ta": "QĐ UBND TP.HCM 26/05/2026; chứa thông tin cá nhân người đại diện → không chiếu nguyên trang",
+   "tags": [
+    "phap-ly",
+    "chu-truong",
+    "3079"
+   ],
+   "url": "https://drive.google.com/file/d/1NfaPlx6fdv5MNRepbqroVchd3jIgvNgS/view",
+   "dung_cho_video": "che-thong-tin",
+   "ngay": "2026-05-26",
+   "ghi_chu": "Nếu quay màn hình: chỉ trang 1 phần tiêu đề, che số định danh."
+  },
+  {
+   "id": "qh-1-500",
+   "ten": "Văn bản chấp thuận quy hoạch tổng mặt bằng kèm bản vẽ",
+   "nhom": "01-phap-ly",
+   "loai": "pdf",
+   "mo_ta": "CV 2230/UBND ngày 03/09/2026, kèm bản vẽ tổng mặt bằng (81 MB)",
+   "tags": [
+    "phap-ly",
+    "quy-hoach",
+    "1/500",
+    "tong-mat-bang"
+   ],
+   "url": "https://drive.google.com/file/d/1c-KsRHGHk9ux9e7rGFvAr2nQaDaCD-gB/view",
+   "dung_cho_video": "duoc",
+   "ngay": "2026-09-03"
+  },
+  {
+   "id": "tb-coc-thu",
+   "ten": "Thông báo thi công cọc thử",
+   "nhom": "01-phap-ly",
+   "loai": "pdf",
+   "mo_ta": "TB 02/2026/TB-VXG ngày 10/10/2026",
+   "tags": [
+    "phap-ly",
+    "khoi-cong",
+    "coc-thu"
+   ],
+   "url": "https://drive.google.com/file/d/1fZHeJJA5x2sasrdiRwfSaCjHElwGaPrG/view",
+   "dung_cho_video": "duoc",
+   "ngay": "2026-10-10"
+  },
+  {
+   "id": "thu-muc-phap-ly",
+   "ten": "Thư mục pháp lý",
+   "nhom": "01-phap-ly",
+   "loai": "thu-muc",
+   "mo_ta": "Ba văn bản pháp lý trên",
+   "tags": [
+    "phap-ly"
+   ],
+   "url": "https://drive.google.com/drive/folders/1q6nOHc7LcFH4LnElxjDvdi8FfGC2qPzQ",
+   "dung_cho_video": "khong"
+  },
+  {
+   "id": "cs-khach-hang",
+   "ten": "Chính sách bán hàng – khách hàng (Kick-off)",
+   "nhom": "02-chinh-sach",
+   "loai": "pdf",
+   "mo_ta": "Phương thức thanh toán, chiết khấu, ưu đãi, rút thăm",
+   "tags": [
+    "chinh-sach",
+    "thanh-toan",
+    "chiet-khau",
+    "uu-dai"
+   ],
+   "url": "https://drive.google.com/file/d/1pCzDa40CyzRtct3UcfbPIStDRvXgB1UQ/view",
+   "dung_cho_video": "duoc",
+   "ngay": "2026-11-10",
+   "ghi_chu": "Chính sách có thể đổi khi mở bán; kiểm tra lại ngày hiệu lực."
+  },
+  {
+   "id": "cs-sales",
+   "ten": "Chính sách bán hàng – chuyên viên (Kick-off)",
+   "nhom": "02-chinh-sach",
+   "loai": "pdf",
+   "mo_ta": "Chính sách nội bộ cho chuyên viên",
+   "tags": [
+    "chinh-sach",
+    "noi-bo"
+   ],
+   "url": "https://drive.google.com/file/d/1Q5vbnAbSSiNngvkMKhy09MjjFrCp8b18/view",
+   "dung_cho_video": "khong",
+   "ngay": "2026-11-10",
+   "ghi_chu": "Nội bộ – không đưa lên video."
+  },
+  {
+   "id": "cs-dai-ly",
+   "ten": "Thư mục chính sách đại lý",
+   "nhom": "02-chinh-sach",
+   "loai": "thu-muc",
+   "mo_ta": "Nội bộ đại lý",
+   "tags": [
+    "chinh-sach",
+    "noi-bo"
+   ],
+   "url": "https://drive.google.com/drive/folders/1hH9t5b0-yYPy5N--V2vaKj9W0VO7q_S9",
+   "dung_cho_video": "khong"
+  },
+  {
+   "id": "phieu-tinh-gia",
+   "ten": "Phiếu báo giá dự kiến (bản mẫu)",
+   "nhom": "02-chinh-sach",
+   "loai": "xlsx",
+   "mo_ta": "Mẫu 20/11/2026; chủ file đã cho vào thùng rác 25/11/2026",
+   "tags": [
+    "gia",
+    "phieu-tinh-gia"
+   ],
+   "url": "https://docs.google.com/spreadsheets/d/14pleo78p_MSiBC7OkS_uhF3vcCTIHieY/edit",
+   "dung_cho_video": "khong",
+   "ngay": "2026-11-20",
+   "ghi_chu": "Chờ bản chính thức."
+  },
+  {
+   "id": "leaflet",
+   "ten": "E-leaflet Happy One Elite",
+   "nhom": "03-mat-bang",
+   "loai": "pdf",
+   "mo_ta": "23 trang: vị trí, 8 lý do, tiện ích 3 tầng, mặt bằng tầng 1–25, mặt bằng căn mẫu có diện tích (31 MB)",
+   "tags": [
+    "leaflet",
+    "mat-bang",
+    "mat-bang-can",
+    "tien-ich",
+    "vi-tri",
+    "8-ly-do"
+   ],
+   "url": "https://drive.google.com/file/d/17oUew3tYQC1PnTtoRH8DcvXhRL9QZWv3/view",
+   "dung_cho_video": "duoc",
+   "ghi_chu": "Trang 9–15: mặt bằng tầng; 17–22: mặt bằng căn."
+  },
+  {
+   "id": "thu-muc-mat-bang",
+   "ten": "Thư mục mặt bằng tầng",
+   "nhom": "03-mat-bang",
+   "loai": "thu-muc",
+   "mo_ta": "Hiện trống (25/11/2026) – dùng leaflet",
+   "tags": [
+    "mat-bang"
+   ],
+   "url": "https://drive.google.com/drive/folders/1vJAIa6yTq7l2uqIXSzN8mB0TWEx2xvVb",
+   "dung_cho_video": "khong"
+  },
+  {
+   "id": "phoi-canh-tong-the",
+   "ten": "Phối cảnh tổng thể",
+   "nhom": "04-phoi-canh",
+   "loai": "thu-muc",
+   "mo_ta": "Phối cảnh toàn dự án",
+   "tags": [
+    "phoi-canh",
+    "tong-the",
+    "b-roll"
+   ],
+   "url": "https://drive.google.com/drive/folders/1Z05cUu4ChHb_YwfxuDd8lJLeixliGJRm",
+   "dung_cho_video": "duoc",
+   "ghi_chu": "Gắn chữ 'Hình ảnh minh họa'."
+  },
+  {
+   "id": "phoi-canh-tien-ich",
+   "ten": "Phối cảnh tiện ích 13/11/2026",
+   "nhom": "04-phoi-canh",
+   "loai": "thu-muc",
+   "mo_ta": "Phối cảnh hồ bơi, công viên, rooftop",
+   "tags": [
+    "phoi-canh",
+    "tien-ich",
+    "ho-boi",
+    "rooftop",
+    "b-roll"
+   ],
+   "url": "https://drive.google.com/drive/folders/1ur2ZpMF5bKzlDqwpat0tpvGkPV2MRjmy",
+   "dung_cho_video": "duoc",
+   "ngay": "2026-11-13",
+   "ghi_chu": "Gắn chữ 'Hình ảnh minh họa'."
+  },
+  {
+   "id": "qa",
+   "ten": "Bộ Q&A cho chuyên viên tư vấn",
+   "nhom": "05-tien-ich-ky-thuat",
+   "loai": "pdf",
+   "mo_ta": "Pháp lý, kỹ thuật, bàn giao, tiện ích theo tầng, thủ tục, phí",
+   "tags": [
+    "qa",
+    "ky-thuat",
+    "ban-giao",
+    "tien-ich",
+    "phap-ly"
+   ],
+   "url": "https://drive.google.com/file/d/1eVt3w_fNdH8xkU8Clg_P_EDHkHgI74gp/view",
+   "dung_cho_video": "khong",
+   "ngay": "2026-11-17",
+   "ghi_chu": "Nguồn số liệu, không chiếu."
+  },
+  {
+   "id": "ban-do-tien-ich",
+   "ten": "Bản đồ thời gian di chuyển tới tiện ích",
+   "nhom": "06-vi-tri-ban-do",
+   "loai": "jpg",
+   "mo_ta": "Vòng 2–20 km, số phút tới ~35 điểm (8318×5000 px)",
+   "tags": [
+    "ban-do",
+    "vi-tri",
+    "tien-ich-ngoai-khu",
+    "khoang-cach"
+   ],
+   "url": "https://drive.google.com/file/d/1x_vUfNSO1sMuDRGdLGzRHuKwFFuT7Ovq/view",
+   "dung_cho_video": "duoc"
+  },
+  {
+   "id": "ban-do-lkv",
+   "ten": "Bản đồ liên kết vùng",
+   "nhom": "06-vi-tri-ban-do",
+   "loai": "pdf",
+   "mo_ta": "Vành đai 2/3/4, QL13, metro 2 và 6, sân bay",
+   "tags": [
+    "ban-do",
+    "lien-ket-vung",
+    "metro",
+    "vanh-dai"
+   ],
+   "url": "https://drive.google.com/file/d/1InhoM7FfKLJe1_2yk-I7w6iOIWcvhKRk/view",
+   "dung_cho_video": "duoc"
+  },
+  {
+   "id": "vr360",
+   "ten": "VR 360 toàn dự án",
+   "nhom": "06-vi-tri-ban-do",
+   "loai": "web",
+   "mo_ta": "Tham quan 360°",
+   "tags": [
+    "360",
+    "vr",
+    "tham-quan"
+   ],
+   "url": "https://360.happyoneelite.vn/overview",
+   "dung_cho_video": "duoc",
+   "ghi_chu": "Quay màn hình làm B-roll được."
+  },
+  {
+   "id": "google-maps",
+   "ten": "Vị trí 218 Tam Bình trên Google Maps",
+   "nhom": "06-vi-tri-ban-do",
+   "loai": "web",
+   "mo_ta": "Ghim vị trí",
+   "tags": [
+    "ban-do",
+    "google-maps",
+    "vi-tri"
+   ],
+   "url": "https://www.google.com/maps/search/?api=1&query=218+Tam+B%C3%ACnh+Th%E1%BB%A7+%C4%90%E1%BB%A9c+TP.HCM",
+   "dung_cho_video": "duoc"
+  },
+  {
+   "id": "logo",
+   "ten": "Logo dự án",
+   "nhom": "07-thuong-hieu",
+   "loai": "thu-muc",
+   "mo_ta": "Logo Happy One Elite",
+   "tags": [
+    "logo",
+    "thuong-hieu",
+    "brand"
+   ],
+   "url": "https://drive.google.com/drive/folders/1DIcMIVRoHkCDGNbjBg21ujk6i-FxuPnM",
+   "dung_cho_video": "duoc"
+  },
+  {
+   "id": "cong-cu-mkt",
+   "ten": "Công cụ marketing",
+   "nhom": "07-thuong-hieu",
+   "loai": "thu-muc",
+   "mo_ta": "Ấn phẩm MKT",
+   "tags": [
+    "mkt",
+    "an-pham"
+   ],
+   "url": "https://drive.google.com/drive/folders/1dt7GuE9edgL1kmYsj91neQJCU0jDRWfn",
+   "dung_cho_video": "duoc"
+  },
+  {
+   "id": "social-post",
+   "ten": "Bài đăng mạng xã hội mẫu",
+   "nhom": "07-thuong-hieu",
+   "loai": "thu-muc",
+   "mo_ta": "Social post CĐT",
+   "tags": [
+    "social",
+    "bai-dang"
+   ],
+   "url": "https://drive.google.com/drive/folders/1gOSADney88bV435uvCA6vMIRt4CmEDvS",
+   "dung_cho_video": "duoc"
+  },
+  {
+   "id": "media",
+   "ten": "Media dự án",
+   "nhom": "08-video-media",
+   "loai": "thu-muc",
+   "mo_ta": "Ảnh, video thô",
+   "tags": [
+    "media",
+    "b-roll"
+   ],
+   "url": "https://drive.google.com/drive/folders/1XV24DE5wnOjf3ID75XyM1lKC4zQZnEfD",
+   "dung_cho_video": "duoc"
+  },
+  {
+   "id": "tvc",
+   "ten": "TVC dự án",
+   "nhom": "08-video-media",
+   "loai": "thu-muc",
+   "mo_ta": "Video TVC chính thức",
+   "tags": [
+    "tvc",
+    "video",
+    "b-roll"
+   ],
+   "url": "https://drive.google.com/drive/folders/1F1xSEA4oCKEiks2j-KOmLL4cOCks5AvM",
+   "dung_cho_video": "duoc",
+   "ghi_chu": "Chỉ cắt đoạn ngắn, giữ logo CĐT."
+  },
+  {
+   "id": "dao-tao",
+   "ten": "Thư mục đào tạo dự án",
+   "nhom": "09-dao-tao",
+   "loai": "thu-muc",
+   "mo_ta": "Slide/ghi âm đào tạo",
+   "tags": [
+    "dao-tao",
+    "slide"
+   ],
+   "url": "https://drive.google.com/drive/folders/1Z1WmftA22znU0-wci4hneEkJsP2eRa7D",
+   "dung_cho_video": "khong"
+  },
+  {
+   "id": "slide-thinh",
+   "ten": "Slide đào tạo sales HPOE – anh Thịnh",
+   "nhom": "09-dao-tao",
+   "loai": "pptx",
+   "mo_ta": "63 slide: CĐT, dự án cũ, pháp lý, vị trí, tiện ích, mặt bằng, bàn giao. Hào giữ file gốc (không có trên Drive VXS)",
+   "tags": [
+    "dao-tao",
+    "slide",
+    "du-an-cu",
+    "ban-giao-so"
+   ],
+   "dung_cho_video": "duoc",
+   "ngay": "2026-11-19",
+   "ghi_chu": "Ảnh dự án cũ, lễ trao sổ dùng làm B-roll uy tín CĐT."
+  },
+  {
+   "id": "ho-so-gdoc",
+   "ten": "Hồ sơ dự án & bộ trả lời Zalo (Google Docs của Hào)",
+   "nhom": "10-ho-so-noi-bo",
+   "loai": "gdoc",
+   "mo_ta": "Bản tổng hợp 25/11/2026 trong Drive haoskyland@gmail.com",
+   "tags": [
+    "ho-so",
+    "zalo"
+   ],
+   "url": "https://docs.google.com/document/d/1IynDu6DOkX9QOUyc6OhozHQ-zMJfYtz4JEoOFiAYHQI/edit",
+   "dung_cho_video": "khong",
+   "ngay": "2026-11-25"
+  }
+ ]
+}

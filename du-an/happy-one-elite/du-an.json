@@ -1,0 +1,442 @@
+{
+ "slug": "happy-one-elite",
+ "cap_nhat": "2026-11-25",
+ "quy_uoc": "trang_thai: 'da_xac_minh' = có văn bản CĐT/nhà nước; 'tham_khao' = slide/ghi âm/báo; 'can_kiem_chung' = mâu thuẫn hoặc chưa có văn bản → KHÔNG đưa lên màn hình.",
+ "tong_quan": {
+  "ten_phap_ly": {
+   "gia_tri": "Dự án Chung cư cao tầng Vạn Xuân Tam Bình",
+   "nguon": "QĐ 3079/QĐ-UBND 26/05/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "ten_thuong_mai": {
+   "gia_tri": "Happy One Elite",
+   "nguon": "QĐ 3079/QĐ-UBND 26/05/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "slogan": {
+   "gia_tri": "Live Above. Live Elite",
+   "nguon": "E-leaflet",
+   "trang_thai": "da_xac_minh"
+  },
+  "dia_chi": {
+   "gia_tri": "218 Tam Bình, phường Tam Bình, TP.HCM (Thủ Đức cũ)",
+   "nguon": "Báo động thổ 15/10/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "chu_dau_tu": {
+   "gia_tri": "Công ty CP Tập đoàn Địa ốc Vạn Xuân (Vạn Xuân Group)",
+   "nguon": "QĐ 3079/QĐ-UBND 26/05/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "trien_khai_kinh_doanh": {
+   "gia_tri": "Công ty CP VX Homes",
+   "nguon": "Q&A VX Homes 17/11/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "dien_tich_dat_m2": {
+   "gia_tri": 8760.7,
+   "ghi_chu": "7.848 m² phù hợp quy hoạch + 912,7 m² lộ giới",
+   "nguon": "QĐ 3079/QĐ-UBND 26/05/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "mat_do_xay_dung": {
+   "gia_tri": "39,87% (QĐ: khoảng 40%)",
+   "nguon": "Slide đào tạo 19/11/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "he_so_su_dung_dat": {
+   "gia_tri": 8.0,
+   "nguon": "QĐ 3079/QĐ-UBND 26/05/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "dan_so": {
+   "gia_tri": 1200,
+   "nguon": "QĐ 3079/QĐ-UBND 26/05/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "quy_mo": {
+   "gia_tri": "2 tháp A–B, 25 tầng nổi + tầng thượng (26), 2 tầng hầm",
+   "nguon": "Slide đào tạo 19/11/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "tong_dien_tich_san_m2": {
+   "gia_tri": "90.400 (slide, có vẻ gồm hầm) / 62.826,13 (Cafeland, phần nổi)",
+   "trang_thai": "can_kiem_chung"
+  },
+  "tong_san_pham": {
+   "gia_tri": 784,
+   "nguon": "Slide đào tạo 19/11/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "von_dau_tu_ty": {
+   "gia_tri": 2036,
+   "nguon": "QĐ 3079/QĐ-UBND 26/05/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  "giai_thuong": {
+   "gia_tri": "PropertyGuru Vietnam Property Awards 2026 – Best Condo Architectural Design (HCMC), Winner",
+   "nguon": "Slide đào tạo 19/11/2026, leaflet",
+   "trang_thai": "da_xac_minh"
+  }
+ },
+ "moc_thoi_gian": [
+  {
+   "moc": "Chấp thuận chủ trương đầu tư",
+   "ngay": "2026-05-26",
+   "nguon": "QĐ 3079/QĐ-UBND 26/05/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  {
+   "moc": "Chấp thuận quy hoạch tổng mặt bằng (CV 2230/UBND)",
+   "ngay": "2026-09-03",
+   "nguon": "Q&A VX Homes 17/11/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  {
+   "moc": "Thông báo khởi công cọc thử (02/2026/TB-VXG)",
+   "ngay": "2026-10-10",
+   "nguon": "Q&A VX Homes 17/11/2026",
+   "trang_thai": "da_xac_minh"
+  },
+  {
+   "moc": "Lễ động thổ, ép cọc thử",
+   "ngay": "2026-10-15",
+   "nguon": "Báo Thị trường Tài chính Tiền tệ",
+   "trang_thai": "da_xac_minh"
+  },
+  {
+   "moc": "Ký VBTT (văn bản thỏa thuận quyền ưu tiên mua)",
+   "ngay": "dự kiến từ 2026-12-31",
+   "nguon": "Phiếu báo giá mẫu 20/11/2026",
+   "trang_thai": "tham_khao"
+  },
+  {
+   "moc": "Ký HĐMB",
+   "ngay": "dự kiến Q3/2027 (chính sách: Q3–4/2027)",
+   "nguon": "Q&A VX Homes 17/11/2026",
+   "trang_thai": "tham_khao"
+  },
+  {
+   "moc": "Cất nóc",
+   "ngay": "dự kiến Q3–4/2028",
+   "nguon": "Chính sách KH 10/11/2026",
+   "trang_thai": "tham_khao"
+  },
+  {
+   "moc": "Bàn giao",
+   "ngay": "dự kiến Q3/2029 (chính sách: Q3–4/2029)",
+   "nguon": "Q&A VX Homes 17/11/2026",
+   "trang_thai": "tham_khao"
+  }
+ ],
+ "san_pham": [
+  {
+   "loai": "1PN (1BR)",
+   "so_can": 108,
+   "ty_le": "14%",
+   "gfa_m2": "35,88–37,03",
+   "thong_thuy_mau_m2": "31,73"
+  },
+  {
+   "loai": "1PN+ (1BR+)",
+   "so_can": 93,
+   "ty_le": "12%",
+   "gfa_m2": "60,34–61,55",
+   "thong_thuy_mau_m2": "54,13–54,41"
+  },
+  {
+   "loai": "2PN (2BR)",
+   "so_can": 266,
+   "ty_le": "33,6%",
+   "gfa_m2": "69,80–71,01",
+   "thong_thuy_mau_m2": "63,14–63,15"
+  },
+  {
+   "loai": "2PN+ (2BR+)",
+   "so_can": 82,
+   "ty_le": "10,5%",
+   "gfa_m2": "104,67–105,64",
+   "thong_thuy_mau_m2": "95,34"
+  },
+  {
+   "loai": "Căn sân vườn (Garden)",
+   "so_can": 5,
+   "ty_le": "0,6%",
+   "gfa_m2": "~70",
+   "trang_thai": "can_kiem_chung"
+  },
+  {
+   "loai": "Space Villa",
+   "so_can": 2,
+   "ty_le": "0,3%",
+   "gfa_m2": "~70",
+   "trang_thai": "can_kiem_chung"
+  },
+  {
+   "loai": "Officetel (tầng 3–6)",
+   "so_can": 159,
+   "ty_le": "20%",
+   "gfa_m2": "36,85–69,86",
+   "thong_thuy_mau_m2": "41,77 (OT01), 51,30 (OT07)"
+  },
+  {
+   "loai": "Commercial Single (TMDV-VP, tầng 3)",
+   "so_can": 49,
+   "ty_le": "6%",
+   "gfa_m2": "39,60–69,86"
+  },
+  {
+   "loai": "Commercial Duplex (shophouse tầng 1–2)",
+   "so_can": 20,
+   "ty_le": "2,4%",
+   "gfa_m2": "tầng 1: 59,94–162,98; tầng 2: 40,62–162,98"
+  }
+ ],
+ "san_pham_nguon": "Slide đào tạo 19/11/2026; diện tích: E-leaflet",
+ "ky_thuat": {
+  "nguon": "Q&A VX Homes 17/11/2026",
+  "trang_thai": "da_xac_minh",
+  "muc": {
+   "tran": "Căn hộ/officetel/TMDV-VP trần hoàn thiện 2,7 m (thông tầng 3,4 m); shophouse giao thô 3,4 m",
+   "ham": "Hầm 1 cao 4,5 m; hầm 2 cao 3,3 m; ramp 2 chiều, mỗi chiều 3,8 m",
+   "sanh": "282 m², không có sảnh phụ; hành lang 1,8 m",
+   "logia": "1,2–1,5 m; lan can inox + kính ~1,4 m",
+   "mam_non": "786,24 m²",
+   "khoa_cua": "Khóa thông minh 9 chức năng (intercom, mống mắt, vân tay, Face ID), dự kiến ORBITA",
+   "san": "Khách/bếp gạch 600×1200; phòng ngủ sàn gỗ; WC gạch 400×800; logia 300×600",
+   "bep": "Bếp từ + hút mùi, tủ trên/dưới, mặt đá; không gas trung tâm",
+   "may_lanh": "Khách tự trang bị; chờ sẵn ống đồng; 1PN cục bộ, 1PN+ và 2PN+ hệ Multi",
+   "ho_boi": "Đáy kính, gia nhiệt, điện phân muối khoáng",
+   "bao_hanh": "60 tháng",
+   "phi_bao_tri": "2% giá bán (chưa VAT), đóng khi bàn giao",
+   "noi_that": "Bàn giao hoàn thiện, không gồm nội thất rời"
+  }
+ },
+ "tien_ich": {
+  "tong": 39,
+  "nguon": "Q&A VX Homes 17/11/2026, E-leaflet",
+  "trang_thai": "da_xac_minh",
+  "tang": {
+   "1": [
+    "Cổng chào",
+    "Vườn nhiệt đới",
+    "Sảnh đón âm thanh (Sonic)",
+    "Khu giao hàng, tủ giao hàng thông minh",
+    "Nghiêm Linh Đài",
+    "Quảng trường ánh sáng",
+    "Công viên trung tâm Lumic Grand Park (hồ Nắng Mai, vườn trẻ thơ, vườn ký ức, vườn thư giãn, đường chạy bộ Elite)",
+    "Trường mầm non Elite",
+    "Khu vui chơi trẻ em",
+    "Vườn BBQ",
+    "Sân cầu lông và pickleball",
+    "Khu thể thao đa năng",
+    "3 bãi đỗ xe A, B, C"
+   ],
+   "2": [
+    "Gym",
+    "Wellness Studio",
+    "Thể thao trong nhà",
+    "Phòng tiệc và karaoke",
+    "Thư viện",
+    "Sinh hoạt cộng đồng"
+   ],
+   "12A": [
+    "Công viên âm thanh trên cao: vườn chuông gió, vườn nước, vườn tiếng sỏi",
+    "Công viên ánh sáng trên cao: vườn bình minh, vườn yoga hoàng hôn, vườn mai"
+   ],
+   "26": [
+    "Hồ bơi đáy kính pha lê",
+    "Hồ bơi trẻ em",
+    "Jacuzzi, hồ thủy lực",
+    "Sauna",
+    "Sân tắm nắng",
+    "Sân thể thao trên cao",
+    "Vườn xích đu",
+    "Vườn thảo mộc",
+    "Vườn bậc thang hoàng hôn",
+    "Võng lưới trên không",
+    "Vườn trà",
+    "BBQ trên cao",
+    "Tiểu đình giọt nước",
+    "Phòng thư giãn thượng tầng"
+   ]
+  }
+ },
+ "khoang_cach_phut": {
+  "nguon": "Bản đồ tiện ích VXS (Map Facilities)",
+  "trang_thai": "tham_khao",
+  "ghi_chu": "Số phút do CĐT công bố; khi đưa lên video ghi 'theo CĐT' hoặc 'khoảng'.",
+  "diem": {
+   "BV Đông Sài Gòn": 1,
+   "BV Thủ Đức": 3,
+   "BV Đa khoa Thủ Đức": 3,
+   "THPT Tam Phú": 3,
+   "Chợ Tam Hà": 3,
+   "Chợ đầu mối nông sản Thủ Đức": 3,
+   "Depot Metro Hiệp Bình Phước": 3,
+   "Chợ Tam Bình": 5,
+   "Co.opmart Tam Bình": 5,
+   "THCS Tam Bình": 5,
+   "UBND P. Tam Bình": 5,
+   "ĐH Công nghệ Kỹ thuật TP.HCM": 5,
+   "Tiểu học Tam Bình": 7,
+   "THPT Nguyễn Hữu Huân": 7,
+   "THCS Ngô Chí Quốc": 7,
+   "Ga Metro Thủ Đức": 8,
+   "Chợ Thủ Đức": 8,
+   "Gigamall": 10,
+   "Vincom Plaza Thủ Đức": 10,
+   "Diamond Square Vạn Phúc": 10,
+   "ĐH Luật TP.HCM": 10,
+   "Ga Bình Triệu": 10,
+   "Sun Peninsula": 12,
+   "BV Hoàn Mỹ Thủ Đức": 13,
+   "BV Quốc tế Hạnh Phúc": 14,
+   "Cụm ĐH Quốc gia": 15,
+   "Bến xe Miền Đông mới": 15,
+   "Sân bay Tân Sơn Nhất": 15,
+   "Landmark 81": 17,
+   "BV Quân y 175": 17,
+   "Suối Tiên": 20,
+   "Sân golf Sông Bé": 25,
+   "Trung tâm hành chính mới TP.HCM": 25,
+   "Sân bay Long Thành": 45
+  }
+ },
+ "ha_tang": [
+  {
+   "hang_muc": "Vành đai 2 đoạn 3 (Phạm Văn Đồng – Gò Dưa)",
+   "cdt_noi": "nút giao cách ~200 m",
+   "thuc_te": "đình trệ >5 năm; 7/2026 có nghị quyết tháo gỡ; mục tiêu khép kín VĐ2 cuối 2027",
+   "trang_thai": "can_kiem_chung"
+  },
+  {
+   "hang_muc": "Mở rộng QL13 lên 60 m",
+   "thuc_te": "khởi công 12/2026–1/2027 tùy nguồn, mục tiêu xong cuối 2028",
+   "trang_thai": "tham_khao"
+  },
+  {
+   "hang_muc": "Metro số 2, 6, 10",
+   "thuc_te": "quy hoạch",
+   "trang_thai": "tham_khao"
+  },
+  {
+   "hang_muc": "Mở rộng Tam Bình 30 m, Hiệp Bình 30 m, Tô Ngọc Vân 32 m; Lý Tế Xuyên nối dài; đường 218 Tam Bình",
+   "thuc_te": "quy hoạch, chưa có mốc",
+   "trang_thai": "tham_khao"
+  }
+ ],
+ "gia": {
+  "tham_khao": "từ 59,8 triệu/m² (báo 30/10/2026, 'giá rumor')",
+  "muc_chao_dao_tao": {
+   "can_ho": "61–65 tr/m²",
+   "officetel_tmdv_vp": "60–62 tr/m²",
+   "shophouse": "65–70 tr/m²"
+  },
+  "cach_tinh": "Đơn giá × diện tích thông thủy; chưa VAT 10%, chưa phí bảo trì 2%",
+  "nguon": "Phiếu báo giá mẫu 20/11/2026, Q&A VX Homes 17/11/2026",
+  "trang_thai": "can_kiem_chung",
+  "ghi_chu": "Chưa có bảng giá chính thức → video chỉ nói 'giá tham khảo', không nêu tổng giá từng căn."
+ },
+ "chinh_sach": {
+  "nguon": "Chính sách KH 10/11/2026",
+  "trang_thai": "tham_khao",
+  "ghi_chu": "Có thể ban hành lại khi mở bán chính thức.",
+  "phuong_thuc": [
+   {
+    "ten": "Chuẩn",
+    "chiet_khau": "2%",
+    "lich": "VBTT 5% → 5% → HĐMB 5% → 5% → 10×2,5%/tháng → cất nóc 10% → 5×3%/2 tháng → bàn giao 25% → GCN 5%"
+   },
+   {
+    "ten": "Linh hoạt",
+    "chiet_khau": null,
+    "lich": "VBTT 5% → 5% → HĐMB 5% → 12×1,5%/tháng → cất nóc 2% → 10×1,5%/tháng → bàn giao 45% → GCN 5%"
+   },
+   {
+    "ten": "Nhanh 40%",
+    "chiet_khau": "6%",
+    "lich": "VBTT 5% → 40% → cất nóc 10% → 3×5%/2 tháng → bàn giao 25% → GCN 5%"
+   },
+   {
+    "ten": "Nhanh 65%",
+    "chiet_khau": "10%",
+    "lich": "VBTT 5% → 65% → bàn giao 25% → GCN 5%"
+   },
+   {
+    "ten": "Nhanh 90%",
+    "chiet_khau": "17%",
+    "lich": "VBTT 5% → 90% → GCN 5%"
+   },
+   {
+    "ten": "Vay đối ứng",
+    "chiet_khau": "HTLS 0%, ân hạn gốc 24 tháng",
+    "lich": "VBTT 5% → 5% → HĐMB 5% → NH 35% → cất nóc 10% → NH 10% → bàn giao 25% → GCN 5%"
+   },
+   {
+    "ten": "Vay linh hoạt",
+    "chiet_khau": "HTLS 0%, ân hạn gốc 24 tháng",
+    "lich": "VBTT 5% → 5% → HĐMB 10% → NH 45% → 2,5% → 2,5% → cất nóc 5% → 2,5% → 2,5% → bàn giao 25% → GCN 5%"
+   }
+  ],
+  "uu_dai_them": {
+   "khach_than_thiet": "0,5% / 0,75% / 1% / 1,5% (sở hữu 1 / 2–3 / 4–5 / 6+ SP Happy One)",
+   "mua_si": "0,5% / 1% / 1,5% / 2% (mua 2 / 3–4 / 5–6 / 7+ SP)",
+   "rut_tham": "500 triệu, 250 triệu, SH160i, Quantum S1, 1 căn Commercial Single (KH ký HĐMB đúng quy định)",
+   "khao_sat_nguyen_vong": "50 triệu, lãi 10%/năm, nhân giá trị x2/x1,75/x1,5/x1,25 (cách quy đổi cần kiểm chứng)"
+  }
+ },
+ "du_an_cu": [
+  {
+   "ten": "Happy One Phú Hòa",
+   "ban_giao_nha": "2021-04-17",
+   "ban_giao_so": "2022-01-09"
+  },
+  {
+   "ten": "Happy One Premier",
+   "ban_giao_nha": "2022-11-28",
+   "ban_giao_so": "2023-05-23"
+  },
+  {
+   "ten": "Happy One Central",
+   "ban_giao_nha": "2024-07-25",
+   "ban_giao_so": "2024-12-14"
+  },
+  {
+   "ten": "Happy One Linh Xuân",
+   "tinh_trang": "cất nóc 08/2026 (ghi âm)"
+  },
+  {
+   "ten": "Happy One Mori",
+   "tinh_trang": "mở bán 12/2025, đang xây (ghi âm)"
+  }
+ ],
+ "doi_tac": {
+  "thiet_ke_co_so": "ICIC (VN)",
+  "kien_truc": "Ong & Ong (Singapore)",
+  "canh_quan": "Belt Collins (Mỹ)",
+  "van_hanh": "Savills (Anh)",
+  "nha_thau_coc": "Phan Vũ",
+  "tong_thau": "đang cập nhật",
+  "ngan_hang": "MB theo slide; Q&A ghi đang cập nhật → can_kiem_chung"
+ },
+ "cho_video": {
+  "duoc_noi": [
+   "Chủ đầu tư đã giao nhà và giao sổ 3 dự án Happy One trước",
+   "Hồ bơi đáy kính gia nhiệt trên tầng thượng",
+   "39 tiện ích, mầm non trong dự án",
+   "Khoảng 1–3 phút tới BV Đông Sài Gòn, BV Thủ Đức (theo CĐT)",
+   "Có quyết định chủ trương đầu tư 3079/QĐ-UBND; động thổ 15/10/2026",
+   "Dự kiến bàn giao Q3/2029"
+  ],
+  "khong_noi": [
+   "Cam kết tăng giá, sinh lời chắc chắn, 'cơ hội vàng', 'cháy hàng'",
+   "'Vành đai 2 đang thi công sát dự án' (báo nói đoạn 3 còn đình trệ)",
+   "Tổng giá từng căn khi chưa có bảng giá chính thức",
+   "'Đã có sổ hồng' hay 'đã ký HĐMB' (đang giai đoạn VBTT)",
+   "Ngân hàng cụ thể khi chưa có văn bản",
+   "Mọi mục có trang_thai 'can_kiem_chung'"
+  ],
+  "ghi_chu_hinh": "Ảnh phối cảnh phải gắn chữ 'Hình ảnh minh họa'."
+ }
+}

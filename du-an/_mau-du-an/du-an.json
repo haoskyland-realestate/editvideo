@@ -1,0 +1,50 @@
+{
+ "slug": "<slug>",
+ "cap_nhat": "YYYY-MM-DD",
+ "quy_uoc": "trang_thai: 'da_xac_minh' | 'tham_khao' | 'can_kiem_chung' (không đưa lên màn hình)",
+ "tong_quan": {
+  "ten_phap_ly": {
+   "gia_tri": "",
+   "nguon": "",
+   "trang_thai": "can_kiem_chung"
+  },
+  "ten_thuong_mai": {
+   "gia_tri": "",
+   "nguon": "",
+   "trang_thai": "can_kiem_chung"
+  },
+  "dia_chi": {
+   "gia_tri": "",
+   "nguon": "",
+   "trang_thai": "can_kiem_chung"
+  },
+  "chu_dau_tu": {
+   "gia_tri": "",
+   "nguon": "",
+   "trang_thai": "can_kiem_chung"
+  },
+  "tong_san_pham": {
+   "gia_tri": null,
+   "nguon": "",
+   "trang_thai": "can_kiem_chung"
+  }
+ },
+ "moc_thoi_gian": [],
+ "san_pham": [],
+ "ky_thuat": {},
+ "tien_ich": {},
+ "khoang_cach_phut": {},
+ "ha_tang": [],
+ "gia": {},
+ "chinh_sach": {},
+ "du_an_cu": [],
+ "doi_tac": {},
+ "cho_video": {
+  "duoc_noi": [],
+  "khong_noi": [
+   "Cam kết lợi nhuận hoặc tăng giá",
+   "Mọi mục có trang_thai 'can_kiem_chung'"
+  ],
+  "ghi_chu_hinh": "Ảnh phối cảnh phải gắn chữ 'Hình ảnh minh họa'."
+ }
+}

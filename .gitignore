@@ -34,3 +34,6 @@ library/toolchain/
 
 # Style library loops and posters (scripts/style_page.py previews; rebuilt from styles/registry.json, synced with the library)
 library/style-previews/
+
+# file gốc dự án tải từ Drive khi edit (du-an/<slug>/tep-goc/): ở trên Mac, không vào git (repo public)
+du-an/*/tep-goc/
